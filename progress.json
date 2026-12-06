@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-10T17:18:47.881Z",
+  "generated_at": "2026-12-06T15:58:02.135Z",
   "items": {
     "math:32": {
       "kind": "math",
@@ -11,6 +11,19 @@
       "path": "math/0032-softmax-and-cross-entropy",
       "first_solved_at": "2026-10-10T17:18:42.149Z",
       "last_pushed_at": "2026-10-10T17:18:42.149Z"
+    },
+    "problem:2157": {
+      "kind": "problem",
+      "id": "2157",
+      "title": "Multi-Agent Dispatcher: Route, Batch, Fall Back and Merge",
+      "difficulty": "medium",
+      "category": "LLM",
+      "url": "https://www.deep-ml.com/problems/2157",
+      "path": "problems/2157-multi-agent-dispatcher-route-batch-fall-back-and-merge",
+      "first_solved_at": "2026-12-06T15:58:02.744Z",
+      "last_pushed_at": "2026-12-06T15:58:02.744Z",
+      "language": "python",
+      "lines": 59
     }
   }
 }
