@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:58:02.135Z",
+  "generated_at": "2026-12-06T16:25:40.305Z",
   "items": {
     "math:32": {
       "kind": "math",
@@ -24,6 +24,19 @@
       "last_pushed_at": "2026-12-06T15:58:02.744Z",
       "language": "python",
       "lines": 59
+    },
+    "problem:2341": {
+      "kind": "problem",
+      "id": "2341",
+      "title": "Training-Serving Skew: Compare Offline and Online Feature Values",
+      "difficulty": "easy",
+      "category": "MLOps",
+      "url": "https://www.deep-ml.com/problems/2341",
+      "path": "problems/2341-training-serving-skew-compare-offline-and-online-feature-values",
+      "first_solved_at": "2026-12-06T16:25:40.861Z",
+      "last_pushed_at": "2026-12-06T16:25:40.861Z",
+      "language": "python",
+      "lines": 79
     }
   }
 }

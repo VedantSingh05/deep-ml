@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**2** solved · 1 problems · 0 labs · 1 math · 0 intuition
+**3** solved · 2 problems · 0 labs · 1 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Training-Serving Skew: Compare Offline and Online Feature Values](https://www.deep-ml.com/problems/2341) | easy | 2026-12-06 | [solution](problems/2341-training-serving-skew-compare-offline-and-online-feature-values) |
 | [Multi-Agent Dispatcher: Route, Batch, Fall Back and Merge](https://www.deep-ml.com/problems/2157) | medium | 2026-12-06 | [solution](problems/2157-multi-agent-dispatcher-route-batch-fall-back-and-merge) |
 
 ## Math
