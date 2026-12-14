@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**5** solved · 3 problems · 0 labs · 2 math · 0 intuition
+**6** solved · 3 problems · 0 labs · 3 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -21,6 +21,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Derivatives and Gradients](https://www.deep-ml.com/math-problems/1) | easy | 2026-12-14 | [solution](math/0001-derivatives-and-gradients) |
+| [Simpson's Paradox and Confounding](https://www.deep-ml.com/math-problems/101) | easy | 2026-12-14 | [solution](math/0101-simpson-s-paradox-and-confounding) |
 | [Softmax and Cross-Entropy](https://www.deep-ml.com/math-problems/32) | medium | 2026-10-10 | [solution](math/0032-softmax-and-cross-entropy) |
 
 ---

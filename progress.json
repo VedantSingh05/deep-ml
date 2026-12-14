@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:54:52.342Z",
+  "generated_at": "2026-12-14T14:01:05.176Z",
   "items": {
     "math:32": {
       "kind": "math",
@@ -61,6 +61,17 @@
       "path": "math/0001-derivatives-and-gradients",
       "first_solved_at": "2026-12-14T13:54:51.013Z",
       "last_pushed_at": "2026-12-14T13:54:51.013Z"
+    },
+    "math:101": {
+      "kind": "math",
+      "id": "101",
+      "title": "Simpson's Paradox and Confounding",
+      "difficulty": "easy",
+      "category": "Experiments and Causal Inference",
+      "url": "https://www.deep-ml.com/math-problems/101",
+      "path": "math/0101-simpson-s-paradox-and-confounding",
+      "first_solved_at": "2026-12-14T14:01:02.777Z",
+      "last_pushed_at": "2026-12-14T14:01:02.777Z"
     }
   }
 }
